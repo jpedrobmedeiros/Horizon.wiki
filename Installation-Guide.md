@@ -28,9 +28,13 @@ Launch IntelliJ and open IntelliJ as a Project.
 
 Once at IntelliJ's screen, you must to do some actions to secure that the project will run properly.
 
-#### Open the Project's Structure
+#### 5.1 Open the Project's Structure
 
 ![image](https://user-images.githubusercontent.com/42000783/184278023-637902d3-7730-4834-a517-163174266655.png)
+
+#### 5.2 Download SDK
+
+![image](https://user-images.githubusercontent.com/42000783/184278204-a108bb00-f515-40e6-ac6e-c0e57379f283.png)
 
 ### 6. Inserting Files
 
