@@ -40,6 +40,14 @@ We recommend these configurations.
 
 ![image](https://user-images.githubusercontent.com/42000783/184278636-5f29e86c-e2d3-43d5-bd76-ab57bdc46104.png)
 
+Confirm the changes
+
+![image](https://user-images.githubusercontent.com/42000783/184278904-2231339f-edc3-4be0-9e61-0fffa62d3288.png)
+
+Wait to download
+
+![image](https://user-images.githubusercontent.com/42000783/184279062-a1fd9995-4fd4-4a0f-b801-da857d4002f3.png)
+
 ### 6. Inserting Files
 
 Now you have to insert some files from Horizon repository into the opened project.
