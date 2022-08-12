@@ -50,7 +50,7 @@ Wait to download
 
 ### 6. Inserting Files
 
-Now you have to insert some files from Horizon repository into the opened project.
+Once you've downloaded SDK, you'll need to insert some files from Horizon repository into the opened project.
 
 ### 7. Editing Files
 
