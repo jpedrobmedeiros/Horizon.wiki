@@ -62,6 +62,6 @@ Finally you have to use maven in IntelliJ platform to compile IPED. This will ge
 
 ### 9. Adding Valatility 3 Symbols
 
-After all, you must to add in 'C:\Users\<USER>\AppData\Local\Programs\Python\Python3xx\Lib\site-packages\volatility3\symbols' the symbols that you'll need to work.
+After all, you must to add in `C:\Users\<USER>\AppData\Local\Programs\Python\Python3xx\Lib\site-packages\volatility3\symbols` the symbols that you'll need to work.
 
 
