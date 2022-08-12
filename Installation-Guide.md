@@ -34,7 +34,11 @@ Once at IntelliJ's screen, you must to do some actions to secure that the projec
 
 #### 5.2 Download SDK
 
-![image](https://user-images.githubusercontent.com/42000783/184278204-a108bb00-f515-40e6-ac6e-c0e57379f283.png)
+![image](https://user-images.githubusercontent.com/42000783/184278400-85557dfe-aded-49f0-9a2f-7e5b68eae99e.png)
+
+We recommend these configurations.
+
+![image](https://user-images.githubusercontent.com/42000783/184278636-5f29e86c-e2d3-43d5-bd76-ab57bdc46104.png)
 
 ### 6. Inserting Files
 
