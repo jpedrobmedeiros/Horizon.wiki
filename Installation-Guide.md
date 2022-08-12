@@ -24,11 +24,25 @@ Launch IntelliJ and open IntelliJ as a Project.
 
 ![image](https://user-images.githubusercontent.com/42000783/184276661-3d31f04c-33ac-4b01-a0a4-4b311c7fe031.png)
 
-### 5. Inserting Files
+### 5. Setup IntelliJ Environment
+
+Once at IntelliJ's screen, you must to do some actions to secure that the project will run properly.
+
+#### Open the Project's Structure
+
+![image](https://user-images.githubusercontent.com/42000783/184278023-637902d3-7730-4834-a517-163174266655.png)
+
+### 6. Inserting Files
 
 Now you have to insert some files from Horizon repository into the opened project.
 
+### 7. Editing Files
 
+After that, you have to edit some files that are already present into IPED's repository.
+
+### 8. Compiling IPED
+
+Finally you have to use maven in IntelliJ platform to compile IPED. This will generate a new "release" of IPED with Horizon in it.
 
 
 
