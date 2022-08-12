@@ -6,7 +6,7 @@ With Python 3.x installed, run: `pip3 install volatility3`
 
 You can now download IPED. Go to [IPED repository](https://github.com/sepinf-inc/IPED) and clone the repository into your machine.
 
-![image](https://user-images.githubusercontent.com/42000783/184276300-74628a10-dd16-48a6-a2a9-116114ea0f5e.png)
+![image](https://user-images.githubusercontent.com/42000783/184276785-ff2c91b4-3a65-48b1-bfd3-ca0fad70d04c.png)
 
 ### 3. Installing IntelliJ
 
@@ -23,6 +23,12 @@ Launch IntelliJ and open IntelliJ as a Project.
 ![image](https://user-images.githubusercontent.com/42000783/184276612-434b749f-0c44-4a6b-a766-3980bf708a88.png)
 
 ![image](https://user-images.githubusercontent.com/42000783/184276661-3d31f04c-33ac-4b01-a0a4-4b311c7fe031.png)
+
+### 5. Inserting Files
+
+Now you have to insert some files from Horizon repository into the opened project.
+
+
 
 
 
