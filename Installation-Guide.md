@@ -60,7 +60,7 @@ After that, you have to edit some files that are already present into IPED's rep
 
 Finally you have to use maven in IntelliJ platform to compile IPED. This will generate a new "release" of IPED with Horizon in it.
 
-### 9. Adding Valatility 3 Symbols
+### 9. Adding Volatility 3 Symbols
 
 After all, you must to add in `C:\Users\<USER>\AppData\Local\Programs\Python\Python3xx\Lib\site-packages\volatility3\symbols` the symbols that you'll need to work.
 
