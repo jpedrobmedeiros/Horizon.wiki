@@ -52,7 +52,7 @@ Wait to download
 
 Once you've downloaded SDK, you'll need to insert some files from Horizon repository into the opened project.
 
-From Horizon Repository: `Horizon/horizon/conf/MemoryAnalysisConfig.txt`
+From Horizon Repository: `Horizon/horizon/conf/MemoryAnalysisConfig.txt`<br>
 Into Downlaoded IPED Repository: `IPED/iped-app/resources/config/conf/MemoryAnalysisConfig.txt`
 
 From Horizon Repository: `Horizon/horizon/conf/MemoryAnalysisConfig.java`
@@ -64,6 +64,7 @@ Into Downlaoded IPED Repository: `IPED/iped-parsers/iped-parsers-impl/src/main/j
 From Horizon Repository: `Horizon/horizon/parser/util/MemoryPlugin.java`
 Into Downlaoded IPED Repository: `IPED/iped-parsers/iped-parsers-impl/src/main/java/dpf/sp/gpinf/indexer/parsers/util/MemoryPlugin.java`
 
+####
 From Horizon Repository: `Horizon/horizon/parser/util/MemoryPluginBase.java`
 Into Downlaoded IPED Repository: `IPED/iped-parsers/iped-parsers-impl/src/main/java/dpf/sp/gpinf/indexer/parsers/util/MemoryPluginBase.java`
 ### 7. Editing Files
