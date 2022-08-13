@@ -86,6 +86,17 @@ Into Downloaded IPED Repository:<br>
 
 After that, you have to edit some files that are already present into IPED's repository.
 
+File to be Edit:<br>
+`IPED/iped-engine/src/main/java/dpf/sp/gpinf/indexer/process/task/ParsingTask.java`
+Edit:<br>
+```
+private static void setupMemoryAnalysisOptions(MemoryAnalysisConfig memoryAnalysisConfig) {
+    if (memoryAnalysisConfig.isMemoryAnalysisEnabled()) {
+        System.setProperty(MemoryParser.ENABLED_PROP, "true");
+    }
+}
+```
+
 ### 8. Compiling IPED
 
 Finally you have to use maven in IntelliJ platform to compile IPED. This will generate a new "release" of IPED with Horizon in it.
