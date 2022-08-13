@@ -87,7 +87,7 @@ Into Downloaded IPED Repository:<br>
 After that, you have to edit some files that are already present into IPED's repository.
 
 File to be Edit:<br>
-`IPED/iped-engine/src/main/java/dpf/sp/gpinf/indexer/process/task/ParsingTask.java`
+`IPED/iped-engine/src/main/java/dpf/sp/gpinf/indexer/process/task/ParsingTask.java`<br>
 Edit:<br>
 ```
 private static void setupMemoryAnalysisOptions(MemoryAnalysisConfig memoryAnalysisConfig) {
