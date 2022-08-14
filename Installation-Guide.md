@@ -90,7 +90,7 @@ After that, you have to edit some files that are already present into IPED's rep
 This snippet must to be edited inserting this method among the other setup methods.
 
 File to be Edited:<br>
-`IPED/iped-engine/src/main/java/dpf/sp/gpinf/indexer/process/task/ParsingTask.java`<br>
+`IPED\iped-engine\src\main\java\iped\engine\task\ParsingTask.java`<br>
 Edit:<br>
 ```
 private static void setupMemoryAnalysisOptions(MemoryAnalysisConfig memoryAnalysisConfig) {
