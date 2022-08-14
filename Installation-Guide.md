@@ -68,19 +68,19 @@ Into Downloaded IPED Repository:<br>
 From Horizon Repository:<br>
 `Horizon/horizon/parser/MemoryParser.java`<br>
 Into Downloaded IPED Repository:<br>
-`IPED/iped-parsers/iped-parsers-impl/src/main/java/dpf/sp/gpinf/indexer/parsers/`
+`IPED\iped-parsers\iped-parsers-impl\src\main\java\iped\parsers\misc`
 
 #### 6.4 MemoryPlugin.java
 From Horizon Repository:<br>
 `Horizon/horizon/parser/util/MemoryPlugin.java`<br>
 Into Downloaded IPED Repository:<br>
-`IPED/iped-parsers/iped-parsers-impl/src/main/java/dpf/sp/gpinf/indexer/parsers/util/`
+`IPED\iped-parsers\iped-parsers-impl\src\main\java\iped\parsers\util`
 
 #### 6.5 MemoryPluginBase.java
 From Horizon Repository:<br>
 `Horizon/horizon/parser/util/MemoryPluginBase.java`<br>
 Into Downloaded IPED Repository:<br>
-`IPED/iped-parsers/iped-parsers-impl/src/main/java/dpf/sp/gpinf/indexer/parsers/util/`
+`IPED\iped-parsers\iped-parsers-impl\src\main\java\iped\parsers\util`
 
 ### 7. Editing Files
 
