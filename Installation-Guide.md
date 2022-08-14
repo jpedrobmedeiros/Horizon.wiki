@@ -86,7 +86,10 @@ Into Downloaded IPED Repository:<br>
 
 After that, you have to edit some files that are already present into IPED's repository.
 
-File to be Edit:<br>
+#### 7.1 ParsingTask.java
+This file must to be edited inserting this method among the other setup methods.
+
+File to be Edited:<br>
 `IPED/iped-engine/src/main/java/dpf/sp/gpinf/indexer/process/task/ParsingTask.java`<br>
 Edit:<br>
 ```
@@ -95,6 +98,14 @@ private static void setupMemoryAnalysisOptions(MemoryAnalysisConfig memoryAnalys
         System.setProperty(MemoryParser.ENABLED_PROP, "true");
     }
 }
+```
+
+#### 7.2 ParserConfig.xml
+File to be Edited:<br>
+`IPED/iped-app/resources/config/conf/ParserConfig.xml`<br>
+Edit:<br>
+```
+<parser class="dpf.sp.gpinf.indexer.parsers.MemoryParser"></parser>
 ```
 
 ### 8. Compiling IPED
