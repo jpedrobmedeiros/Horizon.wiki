@@ -122,14 +122,14 @@ Edit:<br>
 </mime-type>
 ```
 
-#### 7.4 CategoriesByTypeConfig.txt
-This snippet must be inserted at the end of the file.
+#### 7.4 CategoriesConfig.json
+This snippet must be inserted at the end of the file before the last "]", remember to put a "," after the last entry of file before insert this snippet.
 
 File to be Edited:<br>
-`IPED/iped-app/resources/config/conf/CategoriesByTypeConfig.txt`<br>
+`IPED\iped-app\resources\config\conf\CategoriesConfig.json`<br>
 Edit:<br>
 ```
-Memory Files = application/x-memory
+{"name": "Memory Files", "mimes": ["application/x-memory"]}
 ```
 
 #### 7.5 CategoriesToExpand.txt
