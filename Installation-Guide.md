@@ -62,7 +62,7 @@ Into Downloaded IPED Repository:<br>
 From Horizon Repository:<br>
 `Horizon/horizon/conf/MemoryAnalysisConfig.java`<br>
 Into Downloaded IPED Repository:<br>
-`IPED/iped-engine/src/main/java/dpf/sp/gpinf/indexer/config/`
+`IPED\iped-engine\src\main\java\iped\engine\config`
 
 #### 6.3 MemoryParser.java
 From Horizon Repository:<br>
