@@ -56,31 +56,31 @@ Once you've downloaded SDK, you'll need to insert some files from Horizon reposi
 From Horizon Repository:<br>
 `Horizon/horizon/conf/MemoryAnalysisConfig.txt`<br>
 Into Downloaded IPED Repository:<br>
-`IPED/iped-app/resources/config/conf/`
+`IPED\iped-app\resources\config\conf\`
 
 #### 6.2 MemoryAnalysisConfig.java
 From Horizon Repository:<br>
 `Horizon/horizon/conf/MemoryAnalysisConfig.java`<br>
 Into Downloaded IPED Repository:<br>
-`IPED\iped-engine\src\main\java\iped\engine\config`
+`IPED\iped-engine\src\main\java\iped\engine\config\`
 
 #### 6.3 MemoryParser.java
 From Horizon Repository:<br>
 `Horizon/horizon/parser/MemoryParser.java`<br>
 Into Downloaded IPED Repository:<br>
-`IPED\iped-parsers\iped-parsers-impl\src\main\java\iped\parsers\misc`
+`IPED\iped-parsers\iped-parsers-impl\src\main\java\iped\parsers\misc\`
 
 #### 6.4 MemoryPlugin.java
 From Horizon Repository:<br>
 `Horizon/horizon/parser/util/MemoryPlugin.java`<br>
 Into Downloaded IPED Repository:<br>
-`IPED\iped-parsers\iped-parsers-impl\src\main\java\iped\parsers\util`
+`IPED\iped-parsers\iped-parsers-impl\src\main\java\iped\parsers\util\`
 
 #### 6.5 MemoryPluginBase.java
 From Horizon Repository:<br>
 `Horizon/horizon/parser/util/MemoryPluginBase.java`<br>
 Into Downloaded IPED Repository:<br>
-`IPED\iped-parsers\iped-parsers-impl\src\main\java\iped\parsers\util`
+`IPED\iped-parsers\iped-parsers-impl\src\main\java\iped\parsers\util\`
 
 ### 7. Editing Files
 
