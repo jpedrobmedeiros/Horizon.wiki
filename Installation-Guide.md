@@ -87,7 +87,7 @@ Into Downloaded IPED Repository:<br>
 After that, you have to edit some files that are already present into IPED's repository.
 
 #### 7.1 ParsingTask.java
-This file must to be edited inserting this method among the other setup methods.
+This snippet must to be edited inserting this method among the other setup methods.
 
 File to be Edited:<br>
 `IPED/iped-engine/src/main/java/dpf/sp/gpinf/indexer/process/task/ParsingTask.java`<br>
@@ -101,11 +101,45 @@ private static void setupMemoryAnalysisOptions(MemoryAnalysisConfig memoryAnalys
 ```
 
 #### 7.2 ParserConfig.xml
+This snippet must be inserted at the end of the tag body <parsers>...</parsers>
+
 File to be Edited:<br>
 `IPED/iped-app/resources/config/conf/ParserConfig.xml`<br>
 Edit:<br>
 ```
 <parser class="dpf.sp.gpinf.indexer.parsers.MemoryParser"></parser>
+```
+
+#### 7.3 CustomSignatures.xml
+This snippet must be inserted at the end of the tag body <mime-info>...</mime-info>
+
+File to be Edited:<br>
+`IPED/iped-app/resources/config/conf/CustomSignatures.xml`<br>
+Edit:<br>
+```
+<mime-type type="application/x-memory">
+    <glob pattern="*.horizon"/>
+</mime-type>
+```
+
+#### 7.4 CategoriesByTypeConfig.txt
+This snippet must be inserted at the end of the file.
+
+File to be Edited:<br>
+`IPED/iped-app/resources/config/conf/CategoriesByTypeConfig.txt`<br>
+Edit:<br>
+```
+Memory Files = application/x-memory
+```
+
+#### 7.5 CategoriesToExpand.txt
+This snippet must be inserted at the end of the list of uncommented categories.
+
+File to be Edited:<br>
+`IPED/iped-app/resources/config/conf/CategoriesToExpand.txt`<br>
+Edit:<br>
+```
+Memory Files
 ```
 
 ### 8. Compiling IPED
