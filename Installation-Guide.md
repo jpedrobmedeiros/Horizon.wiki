@@ -146,6 +146,10 @@ Memory Files
 
 Finally you have to use maven in IntelliJ platform to compile IPED. This will generate a new "release" of IPED with Horizon in it.
 
+![image](https://user-images.githubusercontent.com/42000783/184519206-175f5627-f880-4fea-b508-9ba80a29d0e5.png)
+
+![image](https://user-images.githubusercontent.com/42000783/184519287-ce2cf5ee-9e7c-4932-b06b-288a411ad5ea.png)
+
 ### 9. Adding Volatility 3 Symbols
 
 After all, you must to add in `C:\Users\<USER>\AppData\Local\Programs\Python\Python3xx\Lib\site-packages\volatility3\symbols` the symbols that you'll need to work.
