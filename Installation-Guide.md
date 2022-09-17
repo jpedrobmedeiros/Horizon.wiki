@@ -85,13 +85,13 @@ Into Downloaded IPED Repository:<br>
 After that, you have to edit some files that are already present into IPED's repository.
 
 #### 7.1 ParserConfig.xml
-This snippet must be inserted at the end of the tag body <parsers>...</parsers>
+This snippet must be appended in the tag <parsers>...</parsers>
 
 File to be Edited:<br>
 `IPED/iped-app/resources/config/conf/ParserConfig.xml`<br>
 Edit:<br>
 ```
-<parser class="dpf.sp.gpinf.indexer.parsers.MemoryParser"></parser>
+<parser class="iped.parsers.misc.MemoryParser"></parser>
 ```
 
 #### 7.2 CustomSignatures.xml
