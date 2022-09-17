@@ -38,7 +38,7 @@ Once at IntelliJ's screen, you must to do some actions to secure that the projec
 
 We recommend these configurations.
 
-![image](https://user-images.githubusercontent.com/42000783/184278636-5f29e86c-e2d3-43d5-bd76-ab57bdc46104.png)
+![image](https://user-images.githubusercontent.com/42000783/190862866-6d3710a6-ccd6-4e8d-8fb8-f8230c06abc7.png)
 
 Confirm the changes
 
