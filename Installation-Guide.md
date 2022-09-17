@@ -42,11 +42,9 @@ We recommend these configurations.
 
 Confirm the changes
 
-![image](https://user-images.githubusercontent.com/42000783/184278904-2231339f-edc3-4be0-9e61-0fffa62d3288.png)
+![image](https://user-images.githubusercontent.com/42000783/190863075-ae8bcc49-ae07-4714-ad07-8c08914e88b5.png)
 
-Wait to download
-
-![image](https://user-images.githubusercontent.com/42000783/184279062-a1fd9995-4fd4-4a0f-b801-da857d4002f3.png)
+Wait to download and install... The progess is showed on right-bottom corner.
 
 ### 6. Inserting Files
 
