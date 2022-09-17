@@ -84,21 +84,7 @@ Into Downloaded IPED Repository:<br>
 
 After that, you have to edit some files that are already present into IPED's repository.
 
-#### 7.1 ParsingTask.java
-This snippet must to be edited inserting this method among the other setup methods.
-
-File to be Edited:<br>
-`IPED\iped-engine\src\main\java\iped\engine\task\ParsingTask.java`<br>
-Edit:<br>
-```
-private static void setupMemoryAnalysisOptions(MemoryAnalysisConfig memoryAnalysisConfig) {
-    if (memoryAnalysisConfig.isMemoryAnalysisEnabled()) {
-        System.setProperty(MemoryParser.ENABLED_PROP, "true");
-    }
-}
-```
-
-#### 7.2 ParserConfig.xml
+#### 7.1 ParserConfig.xml
 This snippet must be inserted at the end of the tag body <parsers>...</parsers>
 
 File to be Edited:<br>
@@ -108,7 +94,7 @@ Edit:<br>
 <parser class="dpf.sp.gpinf.indexer.parsers.MemoryParser"></parser>
 ```
 
-#### 7.3 CustomSignatures.xml
+#### 7.2 CustomSignatures.xml
 This snippet must be inserted at the end of the tag body <mime-info>...</mime-info>
 
 File to be Edited:<br>
@@ -120,7 +106,7 @@ Edit:<br>
 </mime-type>
 ```
 
-#### 7.4 CategoriesConfig.json
+#### 7.3 CategoriesConfig.json
 This snippet must be inserted at the end of the file before the last "]", remember to put a "," after the last entry of file before insert this snippet.
 
 File to be Edited:<br>
@@ -130,7 +116,7 @@ Edit:<br>
 {"name": "Memory Files", "mimes": ["application/x-memory"]}
 ```
 
-#### 7.5 CategoriesToExpand.txt
+#### 7.4 CategoriesToExpand.txt
 This snippet must be inserted at the end of the list of uncommented categories.
 
 File to be Edited:<br>
