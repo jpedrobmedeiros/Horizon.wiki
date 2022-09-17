@@ -6,6 +6,8 @@ With Python 3.x installed, run: `pip3 install volatility3`
 
 You can now download IPED. Go to [IPED repository](https://github.com/sepinf-inc/IPED) and clone the repository **4.0.x** into your machine.
 
+![image](https://user-images.githubusercontent.com/42000783/190870641-4799acb6-d8bb-4712-b07e-278e9eb48bce.png)
+
 ![image](https://user-images.githubusercontent.com/42000783/184276785-ff2c91b4-3a65-48b1-bfd3-ca0fad70d04c.png)
 
 ### 3. Installing IntelliJ
