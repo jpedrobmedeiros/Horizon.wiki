@@ -157,6 +157,6 @@ After that, you must to add in `C:\Users\<USER>\AppData\Local\Programs\Python\Py
 
 ### 10. Adding and Activating Horizon Plugins
 
-Finishing, you must to add in `IPED\target\release\plugins\` the jars founded in `Horizon\plugins\` folder present in this repository.
+Finishing, you must to add in `IPED\target\release\plugins\` the jars founded in `Horizon\plugins\` folder present in this repository. So then, you must to activate the plugins that you need, for that edit the file `IPED\target\release\iped-4.x-snapshot\conf\MemoryAnalysisConfig.txt` setting to true the property `EnableMemoryAnalysis` and the plugins as you wish.
 
 
