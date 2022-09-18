@@ -1,3 +1,8 @@
+## !!WARNING!!
+
+Before install Horizon, make suke that IPED can run in your machine.
+We recommend more than 4 GB of RAM to that.
+
 ### 1. Installing Volatility 3 Library
 
 With Python 3.x installed, run: `pip3 install volatility3`
