@@ -97,7 +97,7 @@ configManager.addObject(new MemoryAnalysisConfig());
 ```
 
 #### 7.2 ParserConfig.xml
-This snippet must be appended in the tag <parsers>...</parsers>
+This snippet must be appended in the tag `<parsers>...</parsers>`
 
 File to be Edited:<br>
 `IPED/iped-app/resources/config/conf/ParserConfig.xml`<br>
