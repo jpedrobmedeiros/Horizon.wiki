@@ -30,7 +30,27 @@ Select all jars in `IPED\target\release\iped-4.1-snapshot\lib\` folder, then pre
 
 ![image](https://user-images.githubusercontent.com/42000783/190927233-3b4af1af-074b-4aff-9a1a-01bca47a8f98.png)
 
+![image](https://user-images.githubusercontent.com/42000783/190927965-e83e4009-7230-4283-8d94-a66fb8abef56.png)
 
+![image](https://user-images.githubusercontent.com/42000783/190927996-50ad540b-bac9-4f92-93d6-81916f36057f.png)
+
+![image](https://user-images.githubusercontent.com/42000783/190928049-02af51c0-474d-4cc2-8304-945ae97db355.png)
+
+![image](https://user-images.githubusercontent.com/42000783/190928104-3b3bf604-f47f-4736-a219-fb60301fc7b1.png)
+
+![image](https://user-images.githubusercontent.com/42000783/190928126-4c3c211d-99d5-4808-a9a8-7a789dc3330d.png)
+
+![image](https://user-images.githubusercontent.com/42000783/190928176-0c129372-5ca2-4df3-b79f-83406579db46.png)
+
+![image](https://user-images.githubusercontent.com/42000783/190928212-92a6ed17-ac54-4ec4-a8bc-ad5119f16964.png)
+
+![image](https://user-images.githubusercontent.com/42000783/190928305-0fe6dabb-0adf-442a-9986-c7e7b5d15f6d.png)
+
+![image](https://user-images.githubusercontent.com/42000783/190928285-6ec9e6be-c53e-451e-b923-f69b9c942038.png)
+
+![image](https://user-images.githubusercontent.com/42000783/190928349-b8e41c6b-4d3a-4573-98f8-f855cbbafc8a.png)
+
+![image](https://user-images.githubusercontent.com/42000783/190928522-c04f939b-97bd-410e-9aa4-6411138b6d60.png)
 
 
 
