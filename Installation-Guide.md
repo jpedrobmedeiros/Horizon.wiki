@@ -1,4 +1,4 @@
-### !!WARNING!!
+### !! WARNING !!
 
 Before install Horizon, make suke that IPED can run in your machine.
 We recommend more than 4 GB of RAM to that.
@@ -153,6 +153,10 @@ Finally you have to use maven in IntelliJ platform to compile IPED. This will ge
 
 ### 9. Adding Volatility 3 Symbols
 
-After all, you must to add in `C:\Users\<USER>\AppData\Local\Programs\Python\Python3xx\Lib\site-packages\volatility3\symbols` the symbols that you'll need to work.
+After that, you must to add in `C:\Users\<USER>\AppData\Local\Programs\Python\Python3xx\Lib\site-packages\volatility3\symbols` the symbols that you'll need to work.
+
+### 10. Adding and Activating Horizon Plugins
+
+Finishing, you must to add in `IPED\target\release\plugins\` the jars founded in `Horizon\plugins\` folder present in this repository.
 
 
