@@ -1,4 +1,4 @@
-## !!WARNING!!
+### !!WARNING!!
 
 Before install Horizon, make suke that IPED can run in your machine.
 We recommend more than 4 GB of RAM to that.
