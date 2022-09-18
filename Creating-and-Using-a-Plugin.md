@@ -30,12 +30,6 @@ Select all jars in `IPED\target\release\iped-4.1-snapshot\lib\` folder, then pre
 
 ![image](https://user-images.githubusercontent.com/42000783/190927233-3b4af1af-074b-4aff-9a1a-01bca47a8f98.png)
 
-![image](https://user-images.githubusercontent.com/42000783/190927294-b3ae9180-2153-4ce1-8998-1a1749ba826b.png)
-
-![image](https://user-images.githubusercontent.com/42000783/190927330-1b94ef5a-ecd7-4b93-a68b-9a55459d1649.png)
-
-![image](https://user-images.githubusercontent.com/42000783/190927373-bb2c6be0-e487-4393-a9c3-6a8125b1de3a.png)
-
 
 
 
