@@ -90,13 +90,19 @@ Now, inside out/artifacts/{your_jar_file_name}/ you can found you JAR file!
 
 ### 4. Installing the Plugin
 
-
+Go to your JAR folder in your file manager and copy the JAR file.
 
 ![image](https://user-images.githubusercontent.com/42000783/190928305-0fe6dabb-0adf-442a-9986-c7e7b5d15f6d.png)
 
+Paste the JAR file in IPED\target\release\plugins\ folder.
+
 ![image](https://user-images.githubusercontent.com/42000783/190928285-6ec9e6be-c53e-451e-b923-f69b9c942038.png)
 
+Edit the IPED\target\release\iped-4.x-snapshot\conf\MemoryAnalysisConfig.txt file, adding your plugin class name in the list that corresponds to the system that you've choosed and save the file.
+
 ![image](https://user-images.githubusercontent.com/42000783/190928349-b8e41c6b-4d3a-4573-98f8-f855cbbafc8a.png)
+
+Now your plugin is sucessfuly installed!
 
 ![image](https://user-images.githubusercontent.com/42000783/190928522-c04f939b-97bd-410e-9aa4-6411138b6d60.png)
 
