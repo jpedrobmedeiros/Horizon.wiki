@@ -1,3 +1,7 @@
+!!! EXAMPLES !!!
+
+For a better foundation on building plugins, check out the examples at 
+
 ### 1. Configuring IPED
 
 Open IPED and create a New Project.
