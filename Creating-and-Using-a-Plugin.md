@@ -1,6 +1,6 @@
 !!! EXAMPLES !!!
 
-For a better foundation on building plugins, check out the examples at `Horizon/plugin_examples/`
+For a better foundation on building plugins, check out the examples at `Horizon/plugin_examples/` in this repository.
 
 ### 1. Configuring IPED
 
